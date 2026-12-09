@@ -16,5 +16,5 @@ class Solution(object):
 
             rev = rev * 10 + digit
 
-        return rev * sign # multiply with 1 and reverse  value and -1 if it is less than 0
+        return rev * sign # multiply with 1 and reverse  value and -1 if it is less than 0 #took help of ai by solving this question
         
