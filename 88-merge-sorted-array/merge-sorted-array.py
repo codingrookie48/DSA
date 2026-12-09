@@ -8,11 +8,11 @@ class Solution(object):
         :rtype: None Do not return anything, modify nums1 in-place instead.
         """
 
-        result = []
+        result = []    
         i, j = 0, 0
 
         while i < m and j < n:
-            if nums1[i] <= nums2[j]:
+            if nums1[i] <= nums2[j]:   # if values are same consider first array only 
                 result.append(nums1[i])
                 i += 1
             else:
@@ -20,7 +20,7 @@ class Solution(object):
                 j += 1
 
         while i < m:
-            result.append(nums1[i])
+            result.append(nums1[i]) # remaining values which are not compared goes to result same for nums 2
             i += 1
 
         while j < n:
