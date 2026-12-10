@@ -8,22 +8,8 @@ class Solution(object):
         n=len(nums)
         if k<0:
             return
-        
         else:
             k=k%n
             nums[:]=nums[n-k:]+nums[:n-k]
-            return nums
-     
-    
-
-
-        
-        
-       
-        
-        
-        
-
-        
-
+            return nums[:]
         
